@@ -1,0 +1,7 @@
+<form action="save.php" method="post">
+  Name: <input name="name"><br>
+  Age: <input name="age"><br>
+  Email: <input name="email"><br>
+  <button type="submit">Save</button>
+</form>
+

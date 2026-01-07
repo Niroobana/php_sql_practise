@@ -1,0 +1,30 @@
+relational database 
+mysql
+MariaDB
+PostgreSQL
+SQLSever
+
+no Sql database
+mongoDB
+Firebase 
+
+table 
+row : record
+Column : field 
+
+primary key 
+foreign key 
+
+database main job 
+CRUD operation 
+C-create : add data to database 
+R-Read : read the data
+U-Update : update the data
+D-Delete : delete the data 
+
+sql : 
+
+php+mysql 
+1. connection 
+        MySQLi  : OBJECT ORIENTED  ->MYSQL
+        PDO : PROCEDURAL -> MYSQL,PostgreSQL,SQLlite
