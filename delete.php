@@ -3,7 +3,7 @@ include "db.php";
 
 if (isset($_GET['id'])) {
     $id = $_GET['id'];
-    $sql = "DELETE FROM students WHERE id = $id";
+    $sql = "DELETE FROM studentsystem WHERE id = $id";
     if (mysqli_query($conn, $sql)) {
         header("Location: list.php");
         exit();

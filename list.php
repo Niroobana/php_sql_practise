@@ -11,10 +11,10 @@ $result = mysqli_query($conn, "SELECT * FROM studentsystem");
   <td><?= $row['name'] ?></td>
   <td><?= $row['age'] ?></td>
   <td><?= $row['email'] ?></td>
-  <!-- <td>
+  <td>
     <a href="update.php?id=<?= $row['id'] ?>">Edit</a> |
     <a href="delete.php?id=<?= $row['id'] ?>" onclick="return confirm('Delete this student?')">Delete</a>
-  </td> -->
+  </td>
 </tr>
 
 <?php } ?>

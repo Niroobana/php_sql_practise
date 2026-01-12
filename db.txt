@@ -28,3 +28,15 @@ php+mysql
 1. connection 
         MySQLi  : OBJECT ORIENTED  ->MYSQL
         PDO : PROCEDURAL -> MYSQL,PostgreSQL,SQLlite
+
+
+Form Submit
+   ↓
+Check if submitted
+   ↓
+Validate each field
+   ↓
+If error → show messages
+   ↓
+If no error → insert/update DB
+
